@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Next.js build output
+.next/
+**/.next/
+out/
+**/out/
+
+# Production build output
+build/
+**/build/
+dist/
+**/dist/
+
+# Environment files
+.env*
+**/.env*
+
+# IDEs and OS files
+.DS_Store
+**/.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Log files
+*.log
+**/*.log
+
+# Netlify and Vercel folders
+.netlify
+**/.netlify
+.vercel
+**/.vercel
+
+# TypeScript build info
+*.tsbuildinfo
+**/*.tsbuildinfo
